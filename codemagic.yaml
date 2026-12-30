@@ -1,0 +1,16 @@
+workflows:
+  ios-build:
+    name: Glasser M2 Port IPA
+    max_build_duration: 30
+    instance_type: mac_mini_m2
+    environment:
+      xcode: latest
+    scripts:
+      - name: Install ldid
+        script: brew install ldid
+      - name: Build IPA
+        script: |
+          chmod +x scripts/build_ipa.sh
+          ./scripts/build_ipa.sh
+    artifacts:
+      - build/lara.ipa
