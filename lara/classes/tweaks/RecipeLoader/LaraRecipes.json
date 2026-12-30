@@ -1,0 +1,22 @@
+[
+  {
+    "version": 1, "id": "lara.shapes", "name": "Icon Shapes", "author": "lara-f2",
+    "summary": "Adjust corners, size and labels.",
+    "params": ["@param:slider|radius|Corner radius|27", "@param:slider|scale|Icon scale|1", "@param:switch|hideLabels|Hide labels|false"]
+  },
+  {
+    "version": 1, "id": "lara.palette", "name": "Palette", "author": "lara-f2",
+    "summary": "Change the loader tint and appearance.",
+    "params": ["@param:color|accent|Accent color|#CC416A", "@param:switch|dark|Use dark mode|true"]
+  },
+  {
+    "version": 1, "id": "lara.grid", "name": "Layout", "author": "lara-f2",
+    "summary": "Set grid columns and compact rows.",
+    "params": ["@param:slider|columns|Icons per row|5", "@param:switch|compact|Compact loader|true"]
+  },
+  {
+    "version": 1, "id": "lara.bounce", "name": "Icon Bounce", "author": "lara-f2",
+    "summary": "Animate icons when you tap them.",
+    "params": ["@param:switch|bounce|Bounce on tap|true"]
+  }
+]
